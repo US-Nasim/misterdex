@@ -1,0 +1,24 @@
+{
+  "name": "@misterdex/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read Mister DEX accounts, build trades for its curve and pool programs, and simulate them on the deployed programs.",
+  "license": "BUSL-1.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test --disable-warning=ExperimentalWarning 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@solana/kit": "8.5.0"
+  },
+  "devDependencies": {
+    "@solana/kit": "8.5.0"
+  }
+}
