@@ -7,14 +7,14 @@ License text copyright © 2023 MariaDB plc, All Rights Reserved.
 
 Parameters
 
-Licensor:             <<Nasim Aliev>>
+Licensor:             Nasim Aliev
 
 Licensed Work:        The Mister DEX public kit: the TypeScript SDK, the IDL,
                       the test scenarios, the examples, the tests and the
                       documentation in this repository. Third-party material
                       named in THIRD-PARTY-NOTICES.md is not part of the
                       Licensed Work and keeps its own license.
-                      The Licensed Work is © <<2026>> <<LICENSOR>>
+                      The Licensed Work is © 2026 Nasim Aliev
 
 Additional Use Grant: You may make production use of the Licensed Work to
                       interact with the Mister DEX programs deployed by the
@@ -26,7 +26,7 @@ Additional Use Grant: You may make production use of the Licensed Work to
                       cover production use with any other token-launch,
                       bonding-curve or liquidity-pool program.
 
-Change Date:          <<2030-11-27>>
+Change Date:          2030-11-27
 
 Change License:       Apache License, Version 2.0
 
