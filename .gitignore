@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tgz
+sdk/ts/LICENSE
+sdk/ts/THIRD-PARTY-NOTICES.md
+# Never commit keys or local settings
+*-keypair.json
+id.json
+.env
+.env.*

@@ -1,0 +1,53 @@
+{
+  "name": "@misterdex/sdk",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Read Mister DEX accounts, build trades for its curve and pool programs, and simulate them on the deployed programs.",
+  "keywords": [
+    "solana",
+    "launchpad",
+    "bonding-curve",
+    "amm",
+    "dex",
+    "sdk"
+  ],
+  "homepage": "https://misterdex.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/US-Nasim/misterdex.git",
+    "directory": "sdk/ts"
+  },
+  "bugs": {
+    "url": "https://github.com/US-Nasim/misterdex/issues"
+  },
+  "license": "BUSL-1.1",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "scripts": {
+    "test": "node --test --disable-warning=ExperimentalWarning 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build && cp ../../LICENSE ../../THIRD-PARTY-NOTICES.md ."
+  },
+  "peerDependencies": {
+    "@solana/kit": "8.5.0"
+  },
+  "devDependencies": {
+    "@solana/kit": "8.5.0",
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  }
+}
